@@ -14,3 +14,9 @@ Welcome to the Pythonwang wiki!
 >这是一个引用
 
 [链接到百度](https://www.baidu.com)
+
+*一级重点
+1. 二级重点
+
+1. 重点1
+2. 重点2
