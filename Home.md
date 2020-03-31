@@ -5,7 +5,7 @@ Welcome to the Pythonwang wiki!
 
 * 是点
 
--横线
+- 横线
 
-**加粗**
+**加粗**  
 *斜体*
