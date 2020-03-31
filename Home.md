@@ -29,7 +29,7 @@ Welcome to the Pythonwang wiki!
 |-|--|---|
 |E1|E2|E3|
 
-'''
-import matpolib as mp
+'''  
+import matpolib as mp  
 print(hello world)
-'''
+'''  
