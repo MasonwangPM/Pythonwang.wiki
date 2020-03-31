@@ -9,3 +9,9 @@ Welcome to the Pythonwang wiki!
 
 **加粗**  
 *斜体*
+**_加粗且斜体_**
+~~删除~~
+>这是一个引用
+
+[链接到百度][1]
+[1] = www.baidu.com
