@@ -28,3 +28,8 @@ Welcome to the Pythonwang wiki!
 |P1|P2|P3|
 |-|--|---|
 |E1|E2|E3|
+
+'''
+import matpolib as mp
+print(hello world)
+'''
