@@ -1,5 +1,5 @@
 Welcome to the Pythonwang wiki!
-# try use markdown
+# try to use the markdown
 ## H2
 ### H3
 
