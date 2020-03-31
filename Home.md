@@ -13,5 +13,5 @@ Welcome to the Pythonwang wiki!
 ~~删除~~
 >这是一个引用
 
-[链接到百度][1]
-[1] = www.baidu.com
+[链接到百度][1]  
+[1] = https://www.baidu.com
