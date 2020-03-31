@@ -26,6 +26,7 @@ Welcome to the Pythonwang wiki!
 2. 重点2
 
 |P1|P2|P3|
+|---|
 |E1|E2|E3|
 |:---|:---:|---:|
 |left|middle|right|
