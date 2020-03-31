@@ -8,10 +8,9 @@ Welcome to the Pythonwang wiki!
 - 横线
 
 **加粗**  
-*斜体*
-**_加粗且斜体_**
-~~删除~~
+*斜体*  
+**_加粗且斜体_**  
+~~删除~~  
 >这是一个引用
 
-[链接到百度][1]  
-[1] = https://www.baidu.com
+[链接到百度](https://www.baidu.com)
